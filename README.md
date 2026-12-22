@@ -15,10 +15,6 @@ Every level follows the same format:
 - **Solution:** what finally worked
 - **What I learned:** the concept, and why it matters in real security
 
-## No passwords here
-
-I don't post level passwords. The writeups do have spoilers, so if you're playing these wargames, try the level yourself first and read this when you're stuck.
-
 ## Why I'm doing this
 
 I want to build a career in cybersecurity, with a special interest in red teaming. This repo is part of getting the basics right, especially Linux and the command line.
