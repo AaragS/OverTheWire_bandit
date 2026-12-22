@@ -1,6 +1,6 @@
 # OverTheWire Walkthroughs
 
-This repo is where I write up how I solve the [OverTheWire](https://overthewire.org/wargames/) wargames, level by level.
+This repo is where I write up how I solve the [OverTheWire Bandit](https://overthewire.org/wargames/bandit/) wargames, level by level.
 
 I'm learning cybersecurity, and writing things down helps me check that I actually understood a level and didn't just get lucky with a command. It also gives me something to come back to when I forget.
 
