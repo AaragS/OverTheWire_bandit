@@ -1,42 +1,42 @@
-\# OverTheWire: Bandit, Level 7 → 8
+# OverTheWire: Bandit, Level 7 → 8
 
 
 
-\## Goal
+## Goal
 
 To find the password which is next to the word `millionth`.
 
 
 
-\## Approach
+## Approach
 
 I used the `grep` command and referred to its manual page.
 
 
 
-\## Steps
+## Steps
 
-1\. `man grep`: checked how to use it.
+1. `man grep`: checked how to use it.
 
-2\. `grep millionth data.txt`: searched for the word in the file and got the password with ease.
+2. `grep millionth data.txt`: searched for the word in the file and got the password with ease.
 
 
 
-\## What didn't work
+## What didn't work
 
 None.
 
 
 
-\## Solution
+## Solution
 
 Use `grep <string> <filename>` to find the line with the word.
 
 
 
-\## What I learned
+## What I learned
 
-\- `grep` searches for a word inside a file.
+- `grep` searches for a word inside a file.
 
 \- It shows the whole line where the word is, so I don't have to read the full file.
 
