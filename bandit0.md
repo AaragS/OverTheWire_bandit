@@ -1,32 +1,32 @@
-\# OverTheWire: Bandit, Level 0
+# OverTheWire: Bandit, Level 0
 
 
 
-\## Goal
+## Goal
 
 The main goal of the zeroth level was to log into the game using SSH.
 
 
 
-\## Approach
+## Approach
 
 The username and password were already given, so it was quite easy. I referred to the reading materials given in the level.
 
 
 
-\## Steps
+## Steps
 
-1\. `ssh`: I used it to log into the game with the given username and password.
+1. `ssh`: I used it to log into the game with the given username and password.
 
 
 
-\## What didn't work
+## What didn't work
 
 None, it was quite easy.
 
 
 
-\## Solution
+## Solution
 
 &#x09;SSH username@hostdomain
 
@@ -34,9 +34,9 @@ None, it was quite easy.
 
 
 
-\## What I learned
+## What I learned
 
-\- I got familiar with the `ssh` command.
+- I got familiar with the `ssh` command.
 
-\- SSH is used to log into another computer securely, so it comes up a lot when working with servers.
+- SSH is used to log into another computer securely, so it comes up a lot when working with servers.
 
